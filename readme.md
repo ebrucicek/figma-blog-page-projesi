@@ -1,0 +1,1 @@
+# Blog Page Projesi (Figma) Bu Repo'da
